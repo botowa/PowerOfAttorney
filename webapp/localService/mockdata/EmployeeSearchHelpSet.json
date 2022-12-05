@@ -1,0 +1,101 @@
+[{
+	"Orgunit": "Orgunit 1",
+	"Pernr": "Pernr 1",
+	"EmployeeFirstName": "EmployeeFirstName 1",
+	"EmployeeName": "EmployeeName 1",
+	"OrgunitShort": "OrgunitShort 1",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%201')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 2",
+	"Pernr": "Pernr 2",
+	"EmployeeFirstName": "EmployeeFirstName 2",
+	"EmployeeName": "EmployeeName 2",
+	"OrgunitShort": "OrgunitShort 2",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%202')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 3",
+	"Pernr": "Pernr 3",
+	"EmployeeFirstName": "EmployeeFirstName 3",
+	"EmployeeName": "EmployeeName 3",
+	"OrgunitShort": "OrgunitShort 3",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%203')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 4",
+	"Pernr": "Pernr 4",
+	"EmployeeFirstName": "EmployeeFirstName 4",
+	"EmployeeName": "EmployeeName 4",
+	"OrgunitShort": "OrgunitShort 4",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%204')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 5",
+	"Pernr": "Pernr 5",
+	"EmployeeFirstName": "EmployeeFirstName 5",
+	"EmployeeName": "EmployeeName 5",
+	"OrgunitShort": "OrgunitShort 5",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%205')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 6",
+	"Pernr": "Pernr 6",
+	"EmployeeFirstName": "EmployeeFirstName 6",
+	"EmployeeName": "EmployeeName 6",
+	"OrgunitShort": "OrgunitShort 6",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%206')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 7",
+	"Pernr": "Pernr 7",
+	"EmployeeFirstName": "EmployeeFirstName 7",
+	"EmployeeName": "EmployeeName 7",
+	"OrgunitShort": "OrgunitShort 7",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%207')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 8",
+	"Pernr": "Pernr 8",
+	"EmployeeFirstName": "EmployeeFirstName 8",
+	"EmployeeName": "EmployeeName 8",
+	"OrgunitShort": "OrgunitShort 8",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%208')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 9",
+	"Pernr": "Pernr 9",
+	"EmployeeFirstName": "EmployeeFirstName 9",
+	"EmployeeName": "EmployeeName 9",
+	"OrgunitShort": "OrgunitShort 9",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%209')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}, {
+	"Orgunit": "Orgunit 10",
+	"Pernr": "Pernr 10",
+	"EmployeeFirstName": "EmployeeFirstName 10",
+	"EmployeeName": "EmployeeName 10",
+	"OrgunitShort": "OrgunitShort 10",
+	"__metadata": {
+		"uri": "EmployeeSearchHelpSet('Pernr%2010')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.EmployeeSearchHelp"
+	}
+}]

@@ -1,0 +1,68 @@
+<mvc:View controllerName="ZHCM_XSSVTV.PowerOfAttorney.controller.Worklist" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+	xmlns:core="sap.ui.core" xmlns:data="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" xmlns:semantic="sap.f.semantic">
+	<Page id="page" title="{i18n>worklistTitle}">
+		<VBox width="100%">
+			<Dialog title="{i18n>empList}" stretch="{device>/system/phone}" class="sapUiContentPadding" id="employeeDialog">
+				<content>
+					<Input value="{appView>/filterEmployeeValue}" placeholder="{i18n>emp}" width="100%" liveChange="onSearchEmployee"/>
+					<Table width="auto" items="{path: '/EmployeeSearchHelpSet'}" selectionChange="onEmployeeTableChange" mode="SingleSelectMaster"
+						id="employeeDialogTable">
+						<columns>
+							<Column><Text text="{i18n>Pernr}"/></Column>
+							<Column><Text text="{i18n>EmployeeFirstName}"/></Column>
+							<Column><Text text="{i18n>EmployeeName}"/></Column>
+							<Column><Text text="{i18n>OrgunitShort}"/></Column>
+						</columns>
+						<items>
+							<ColumnListItem>
+								<cells>
+									<Text text="{Pernr}"/>
+									<Text text="{EmployeeFirstName}"/>
+									<Text text="{EmployeeName}"/>
+									<Text text="{OrgunitShort}"/>
+								</cells>
+							</ColumnListItem>
+						</items>
+					</Table>
+				</content>
+				<buttons>
+					<Button text="{i18n>close}" data:id="employeeDialog" press="openCloseDialog"/>
+					<Button type="Accept" enabled="{appView>/bEmpDialogAcceptButton}" data:id="employeeDialog" text="{i18n>select}" press="onEmployeeSelect"/>
+				</buttons>
+			</Dialog>
+			<Table id="table" width="auto" items="{ path: '/PowerOfAttorneyOverviewSet', suspended: true }" noDataText="{i18n>tableNoDataText}"
+				busyIndicatorDelay="0" growing="true" growingScrollToLoad="true" updateFinished="onUpdateFinished">
+				<headerToolbar>
+					<OverflowToolbar>
+						<Input placeholder="{i18n>emp}" data:id="employeeDialog" value="{appView>/filterEmployeeValue}" width="50%" showValueHelp="true"
+							valueHelpRequest="showValueHelp" suggest="onSuggest" showSuggestion="true" suggestionItems="{path: '/EmployeeSearchHelpSet'}"
+							suggestionItemSelected="onSuggestSelected" selectedKey="{appView>/selectedPernr}" filterSuggests="false" valueLiveUpdate="true">
+							<suggestionItems>
+								<core:ListItem text="{EmployeeFirstName} {EmployeeName} ({Pernr})" additionalText="{OrgunitShort}" key="{Pernr}"/>
+							</suggestionItems>
+						</Input>
+						<Button press="onCreate" enabled="{= ${appView>/selectedPernr} ? true : false }" text="{i18n>requestNew}" type="Emphasized"/>
+					</OverflowToolbar>
+				</headerToolbar>
+				<columns>
+					<Column><Text text="{i18n>typeOfAttorney}"/></Column>
+					<Column><Text text="{i18n>orgUnit}"/></Column>
+					<Column><Text text="{i18n>CompCodeTxt}"/></Column>
+					<Column><Text text="{i18n>validFrom}"/></Column>
+					<Column><Text text="{i18n>status}"/></Column>
+				</columns>
+				<items>
+					<ColumnListItem type="Navigation" press="onDisplay">
+						<cells>
+							<Text text="{PoaTypeText}"/>
+							<Text text="{Orgeh}"/>
+							<Text text="{CompCodeTxt}"/>
+							<Text text="{ path: 'ValidFrom', type: 'sap.ui.model.type.Date', formatOptions: { pattern: 'dd/MM/yyyy' } }"/>
+							<Text text="{Status}"/>
+						</cells>
+					</ColumnListItem>
+				</items>
+			</Table>
+		</VBox>
+	</Page>
+</mvc:View>

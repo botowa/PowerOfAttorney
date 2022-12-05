@@ -1,0 +1,11 @@
+{
+	"appBusy": true,
+	"appDelay": 0,
+	"objBusy": true,
+	"objDelay": 0,
+	"bEmpDialogAcceptButton": false,
+	"bIsCreate": false,
+	"bObjChange": false,
+	"bEmpListLoaded": false,
+	"states": {}
+}

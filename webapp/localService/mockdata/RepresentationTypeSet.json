@@ -1,0 +1,71 @@
+[{
+	"RepresentationTypeValue": "RepresentationTypeValue 1",
+	"RepresentationTypeText": "RepresentationTypeText 1",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%201',RepresentationTypeText='RepresentationTypeText%201')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 2",
+	"RepresentationTypeText": "RepresentationTypeText 2",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%202',RepresentationTypeText='RepresentationTypeText%202')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 3",
+	"RepresentationTypeText": "RepresentationTypeText 3",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%203',RepresentationTypeText='RepresentationTypeText%203')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 4",
+	"RepresentationTypeText": "RepresentationTypeText 4",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%204',RepresentationTypeText='RepresentationTypeText%204')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 5",
+	"RepresentationTypeText": "RepresentationTypeText 5",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%205',RepresentationTypeText='RepresentationTypeText%205')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 6",
+	"RepresentationTypeText": "RepresentationTypeText 6",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%206',RepresentationTypeText='RepresentationTypeText%206')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 7",
+	"RepresentationTypeText": "RepresentationTypeText 7",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%207',RepresentationTypeText='RepresentationTypeText%207')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 8",
+	"RepresentationTypeText": "RepresentationTypeText 8",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%208',RepresentationTypeText='RepresentationTypeText%208')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 9",
+	"RepresentationTypeText": "RepresentationTypeText 9",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%209',RepresentationTypeText='RepresentationTypeText%209')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}, {
+	"RepresentationTypeValue": "RepresentationTypeValue 10",
+	"RepresentationTypeText": "RepresentationTypeText 10",
+	"__metadata": {
+		"uri": "RepresentationTypeSet(RepresentationTypeValue='RepresentationTypeValue%2010',RepresentationTypeText='RepresentationTypeText%2010')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.RepresentationType"
+	}
+}]

@@ -1,0 +1,71 @@
+[{
+	"PoaType": "PoaType 1",
+	"PoaTypeText": "PoaTypeText 1",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%201',PoaTypeText='PoaTypeText%201')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 2",
+	"PoaTypeText": "PoaTypeText 2",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%202',PoaTypeText='PoaTypeText%202')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 3",
+	"PoaTypeText": "PoaTypeText 3",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%203',PoaTypeText='PoaTypeText%203')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 4",
+	"PoaTypeText": "PoaTypeText 4",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%204',PoaTypeText='PoaTypeText%204')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 5",
+	"PoaTypeText": "PoaTypeText 5",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%205',PoaTypeText='PoaTypeText%205')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 6",
+	"PoaTypeText": "PoaTypeText 6",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%206',PoaTypeText='PoaTypeText%206')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 7",
+	"PoaTypeText": "PoaTypeText 7",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%207',PoaTypeText='PoaTypeText%207')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 8",
+	"PoaTypeText": "PoaTypeText 8",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%208',PoaTypeText='PoaTypeText%208')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 9",
+	"PoaTypeText": "PoaTypeText 9",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%209',PoaTypeText='PoaTypeText%209')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}, {
+	"PoaType": "PoaType 10",
+	"PoaTypeText": "PoaTypeText 10",
+	"__metadata": {
+		"uri": "PowerOfAttorneyTypeSet(PoaType='PoaType%2010',PoaTypeText='PoaTypeText%2010')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyType"
+	}
+}]

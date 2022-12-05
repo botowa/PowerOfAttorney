@@ -1,0 +1,118 @@
+<mvc:View controllerName="ZHCM_XSSVTV.PowerOfAttorney.controller.Object" xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form"
+	xmlns:data="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" xmlns:mvc="sap.ui.core.mvc" xmlns:semantic="sap.f.semantic">
+	<Page id="page" busy="{appView>/objBusy}" busyIndicatorDelay="{appView>/objDelay}" title="{i18n>objectViewTitle} - {appView>/objMode}">
+		<VBox>
+			<f:SimpleForm editable="false" layout="ResponsiveGridLayout" title="{i18n>masterData}" labelSpanXL="3" labelSpanL="3" labelSpanM="3"
+				labelSpanS="12" adjustLabelSpan="false" emptySpanXL="4" emptySpanL="4" emptySpanM="4" emptySpanS="0" columnsXL="1" columnsL="1" columnsM="1"
+				singleContainerFullSize="false">
+				<f:content>
+					<Label text="{i18n>emp}"/>
+					<Input placeholder="{i18n>emp}" enabled="false" selectedKey="{appView>/selectedPernr}" valueHelpRequest="showValueHelp" suggest="onSuggest"
+						showSuggestion="true" suggestionItemSelected="empSuggestSelected" id="empInput"
+						suggestionItems="{path: '/EmployeeSearchHelpSet', events: { change: '.onEmpChange' } }">
+						<suggestionItems>
+							<core:ListItem text="{EmployeeFirstName} {EmployeeName}" additionalText="{OrgunitShort}" key="{Pernr}"/>
+						</suggestionItems>
+					</Input>
+					<Label required="true" text="{i18n>typeOfAttorney}"/>
+					<ComboBox valueState="{appView>/states/PoaType}" enabled="{appView>/bIsCreate}" change="checkHeader"
+						items="{ path: '/PowerOfAttorneyTypeSet', sorter: { path: 'PoaTypeText' } }" selectedKey="{PoaType}">
+						<core:Item key="{PoaType}" text="{PoaTypeText}"/>
+					</ComboBox>
+					<Label required="true" text="{i18n>validFrom}"/>
+					<DatePicker valueState="{appView>/states/ValidFrom}" change="checkHeader" enabled="{appView>/bIsCreate}"
+						initialFocusedDateValue="{appView>/nowDate}" dateValue="{ValidFrom}" displayFormat="short"/>
+					<Label required="true" text="{i18n>CompCodeTxt}"/>
+					<ComboBox valueState="{appView>/states/CompanyCode}" change="checkHeader" enabled="{appView>/bIsCreate}"
+						items="{ path: '/AccountingAreaSet', sorter: { path: 'CompanyCodeText' } }" selectedKey="{CompanyCode}">
+						<core:Item key="{CompanyCode}" text="{CompanyCodeText}"/>
+					</ComboBox>
+					<Label text="{i18n>orgUnit}"/>
+					<Input value="{OrgunitShort}" id="orgUnitText" enabled="false"/>
+				</f:content>
+			</f:SimpleForm>
+			<Input value="{Orgeh}" id="orgUnit" visible="false"/>
+			<Panel width="100%" class="noPadding">
+				<headerToolbar>
+					<OverflowToolbar>
+						<Title text="{i18n>repScope}"/>
+					</OverflowToolbar>
+				</headerToolbar>
+				<content>
+					<Table id="table" width="100%" noDataText="{i18n>tableNoDataText}" busyIndicatorDelay="0">
+						<columns>
+							<Column><Text text="{i18n>repFrame}"/></Column>
+							<Column><Text text="{i18n>valueLimit}"/></Column>
+							<Column><Text text="{i18n>repType}"/></Column>
+							<Column width="50px" visible="{appView>/bObjChange}"></Column>
+						</columns>
+						<items>
+							<ColumnListItem>
+								<cells>
+									<ComboBox width="100%" enabled="{appView>/bObjChange}" items="{ path: '/RepresentationFrameSet' }" selectedKey="{RepresentationFrame1}">
+										<core:Item key="{RepresentationFrameValue}" text="{RepresentationFrameText}"/>
+									</ComboBox>
+									<Input enabled="{appView>/bObjChange}"
+										value="{parts: ['ValueLimit1', 'EUR'], type:'sap.ui.model.type.Currency', formatOptions: { groupingSeparator: '.'} }"/>
+									<ComboBox width="100%" enabled="{appView>/bObjChange}" items="{ path: '/RepresentationTypeSet' }" selectedKey="{RepresentationType1}">
+										<core:Item key="{RepresentationTypeValue}" text="{RepresentationTypeText}"/>
+									</ComboBox>
+									<Button visible="{appView>/bObjChange}" icon="sap-icon://delete" press="onDeleteRow"/>
+								</cells>
+							</ColumnListItem>
+							<ColumnListItem>
+								<cells>
+									<ComboBox width="100%" enabled="{appView>/bObjChange}" items="{ path: '/RepresentationFrameSet' }" selectedKey="{RepresentationFrame2}">
+										<core:Item key="{RepresentationFrameValue}" text="{RepresentationFrameText}"/>
+									</ComboBox>
+									<Input enabled="{appView>/bObjChange}"
+										value="{parts: ['ValueLimit2', 'EUR'], type:'sap.ui.model.type.Currency', formatOptions: { groupingSeparator: '.'} }"/>
+									<ComboBox width="100%" enabled="{appView>/bObjChange}" items="{ path: '/RepresentationTypeSet' }" selectedKey="{RepresentationType2}">
+										<core:Item key="{RepresentationTypeValue}" text="{RepresentationTypeText}"/>
+									</ComboBox>
+									<Button visible="{appView>/bObjChange}" icon="sap-icon://delete" press="onDeleteRow"/>
+								</cells>
+							</ColumnListItem>
+							<ColumnListItem>
+								<cells>
+									<ComboBox width="100%" enabled="{appView>/bObjChange}" items="{ path: '/RepresentationFrameSet' }" selectedKey="{RepresentationFrame3}">
+										<core:Item key="{RepresentationFrameValue}" text="{RepresentationFrameText}"/>
+									</ComboBox>
+									<Input enabled="{appView>/bObjChange}"
+										value="{parts: ['ValueLimit3', 'EUR'], type:'sap.ui.model.type.Currency', formatOptions: { groupingSeparator: '.'} }"/>
+									<ComboBox width="100%" enabled="{appView>/bObjChange}" items="{ path: '/RepresentationTypeSet' }" selectedKey="{RepresentationType3}">
+										<core:Item key="{RepresentationTypeValue}" text="{RepresentationTypeText}"/>
+									</ComboBox>
+									<Button visible="{appView>/bObjChange}" icon="sap-icon://delete" press="onDeleteRow"/>
+								</cells>
+							</ColumnListItem>
+							<ColumnListItem>
+								<cells>
+									<ComboBox width="100%" enabled="{appView>/bObjChange}" items="{ path: '/RepresentationFrameSet' }" selectedKey="{RepresentationFrame4}">
+										<core:Item key="{RepresentationFrameValue}" text="{RepresentationFrameText}"/>
+									</ComboBox>
+									<Input enabled="{appView>/bObjChange}"
+										value="{parts: ['ValueLimit4', 'EUR'], type:'sap.ui.model.type.Currency', formatOptions: { groupingSeparator: '.'} }"/>
+									<ComboBox width="100%" enabled="{appView>/bObjChange}" items="{ path: '/RepresentationTypeSet' }" selectedKey="{RepresentationType4}">
+										<core:Item key="{RepresentationTypeValue}" text="{RepresentationTypeText}"/>
+									</ComboBox>
+									<Button visible="{appView>/bObjChange}" icon="sap-icon://delete" press="onDeleteRow"/>
+								</cells>
+							</ColumnListItem>
+						</items>
+					</Table>
+				</content>
+			</Panel>
+		</VBox>
+		<footer>
+			<OverflowToolbar>
+				<ToolbarSpacer/>
+				<Button text="{i18n>cancelPOA}" type="Reject" visible="{appView>/bIsCreate}" press="onNavBack"/>
+				<Button text="{i18n>revokePOA}" type="Reject" visible="{= !${appView>/bIsCreate} &amp;&amp; ! ${appView>/bObjChange} }" press="onRevoke"/>
+				<Button text="{i18n>cancelPOA}" type="Reject" visible="{= ${appView>/bObjChange} &amp;&amp; !${appView>/bIsCreate} }" press="onCancel"/>
+				<Button text="{i18n>changePOA}" id="changeButton" visible="{= !${appView>/bIsCreate} }" type="Accept" press="onChangeSave"/>
+				<Button text="{i18n>createPOA}" type="Accept" visible="{appView>/bIsCreate}" press="onCreate"/>
+			</OverflowToolbar>
+		</footer>
+	</Page>
+</mvc:View>

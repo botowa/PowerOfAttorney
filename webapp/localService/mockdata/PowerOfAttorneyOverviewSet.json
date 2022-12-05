@@ -1,0 +1,211 @@
+[{
+	"Subty": "Subty 1",
+	"CompCode": "CompCode 1",
+	"Sprps": "Sprps 1",
+	"Status": "Status 1",
+	"StatusTxt": "StatusTxt 1",
+	"CompCodeTxt": "CompCodeTxt 1",
+	"Operation": "Operation 1",
+	"OperationTxt": "OperationTxt 1",
+	"ValidTo": "/Date(1264178798000)/",
+	"Pernr": "Pernr 1",
+	"Seqnr": "Seqnr 1",
+	"PoaTypeText": "PoaTypeText 1",
+	"PoaType": "PoaType 1",
+	"ValidFrom": "/Date(1114271198000)/",
+	"OrgunitShort": "OrgunitShort 1",
+	"Orgeh": "Orgeh 1",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%201',Sprps='Sprps%201',ValidTo=datetime'2003-10-27T16%3A46%3A48',Pernr='Pernr%201',Seqnr='Seqnr%201',PoaType='PoaType%201',ValidFrom=datetime'2004-04-18T15%3A46%3A48',Orgeh='Orgeh%201')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 2",
+	"CompCode": "CompCode 2",
+	"Sprps": "Sprps 2",
+	"Status": "Status 2",
+	"StatusTxt": "StatusTxt 2",
+	"CompCodeTxt": "CompCodeTxt 2",
+	"Operation": "Operation 2",
+	"OperationTxt": "OperationTxt 2",
+	"ValidTo": "/Date(1224690398000)/",
+	"Pernr": "Pernr 2",
+	"Seqnr": "Seqnr 2",
+	"PoaTypeText": "PoaTypeText 2",
+	"PoaType": "PoaType 2",
+	"ValidFrom": "/Date(1149176798000)/",
+	"OrgunitShort": "OrgunitShort 2",
+	"Orgeh": "Orgeh 2",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%202',Sprps='Sprps%202',ValidTo=datetime'2019-09-04T16%3A46%3A48',Pernr='Pernr%202',Seqnr='Seqnr%202',PoaType='PoaType%202',ValidFrom=datetime'2017-07-14T16%3A46%3A48',Orgeh='Orgeh%202')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 3",
+	"CompCode": "CompCode 3",
+	"Sprps": "Sprps 3",
+	"Status": "Status 3",
+	"StatusTxt": "StatusTxt 3",
+	"CompCodeTxt": "CompCodeTxt 3",
+	"Operation": "Operation 3",
+	"OperationTxt": "OperationTxt 3",
+	"ValidTo": "/Date(1139244398000)/",
+	"Pernr": "Pernr 3",
+	"Seqnr": "Seqnr 3",
+	"PoaTypeText": "PoaTypeText 3",
+	"PoaType": "PoaType 3",
+	"ValidFrom": "/Date(1157730398000)/",
+	"OrgunitShort": "OrgunitShort 3",
+	"Orgeh": "Orgeh 3",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%203',Sprps='Sprps%203',ValidTo=datetime'2006-02-11T16%3A46%3A48',Pernr='Pernr%203',Seqnr='Seqnr%203',PoaType='PoaType%203',ValidFrom=datetime'2014-02-07T15%3A46%3A48',Orgeh='Orgeh%203')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 4",
+	"CompCode": "CompCode 4",
+	"Sprps": "Sprps 4",
+	"Status": "Status 4",
+	"StatusTxt": "StatusTxt 4",
+	"CompCodeTxt": "CompCodeTxt 4",
+	"Operation": "Operation 4",
+	"OperationTxt": "OperationTxt 4",
+	"ValidTo": "/Date(1158421608000)/",
+	"Pernr": "Pernr 4",
+	"Seqnr": "Seqnr 4",
+	"PoaTypeText": "PoaTypeText 4",
+	"PoaType": "PoaType 4",
+	"ValidFrom": "/Date(1090856808000)/",
+	"OrgunitShort": "OrgunitShort 4",
+	"Orgeh": "Orgeh 4",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%204',Sprps='Sprps%204',ValidTo=datetime'2006-09-16T15%3A46%3A48',Pernr='Pernr%204',Seqnr='Seqnr%204',PoaType='PoaType%204',ValidFrom=datetime'2004-07-26T15%3A46%3A48',Orgeh='Orgeh%204')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 5",
+	"CompCode": "CompCode 5",
+	"Sprps": "Sprps 5",
+	"Status": "Status 5",
+	"StatusTxt": "StatusTxt 5",
+	"CompCodeTxt": "CompCodeTxt 5",
+	"Operation": "Operation 5",
+	"OperationTxt": "OperationTxt 5",
+	"ValidTo": "/Date(1532364398000)/",
+	"Pernr": "Pernr 5",
+	"Seqnr": "Seqnr 5",
+	"PoaTypeText": "PoaTypeText 5",
+	"PoaType": "PoaType 5",
+	"ValidFrom": "/Date(990287198000)/",
+	"OrgunitShort": "OrgunitShort 5",
+	"Orgeh": "Orgeh 5",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%205',Sprps='Sprps%205',ValidTo=datetime'2009-03-01T16%3A46%3A48',Pernr='Pernr%205',Seqnr='Seqnr%205',PoaType='PoaType%205',ValidFrom=datetime'2015-12-31T16%3A46%3A48',Orgeh='Orgeh%205')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 6",
+	"CompCode": "CompCode 6",
+	"Sprps": "Sprps 6",
+	"Status": "Status 6",
+	"StatusTxt": "StatusTxt 6",
+	"CompCodeTxt": "CompCodeTxt 6",
+	"Operation": "Operation 6",
+	"OperationTxt": "OperationTxt 6",
+	"ValidTo": "/Date(1050940008000)/",
+	"Pernr": "Pernr 6",
+	"Seqnr": "Seqnr 6",
+	"PoaTypeText": "PoaTypeText 6",
+	"PoaType": "PoaType 6",
+	"ValidFrom": "/Date(1539967598000)/",
+	"OrgunitShort": "OrgunitShort 6",
+	"Orgeh": "Orgeh 6",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%206',Sprps='Sprps%206',ValidTo=datetime'2003-04-21T15%3A46%3A48',Pernr='Pernr%206',Seqnr='Seqnr%206',PoaType='PoaType%206',ValidFrom=datetime'2002-02-08T16%3A46%3A48',Orgeh='Orgeh%206')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 7",
+	"CompCode": "CompCode 7",
+	"Sprps": "Sprps 7",
+	"Status": "Status 7",
+	"StatusTxt": "StatusTxt 7",
+	"CompCodeTxt": "CompCodeTxt 7",
+	"Operation": "Operation 7",
+	"OperationTxt": "OperationTxt 7",
+	"ValidTo": "/Date(1215186408000)/",
+	"Pernr": "Pernr 7",
+	"Seqnr": "Seqnr 7",
+	"PoaTypeText": "PoaTypeText 7",
+	"PoaType": "PoaType 7",
+	"ValidFrom": "/Date(1239378398000)/",
+	"OrgunitShort": "OrgunitShort 7",
+	"Orgeh": "Orgeh 7",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%207',Sprps='Sprps%207',ValidTo=datetime'2008-07-04T15%3A46%3A48',Pernr='Pernr%207',Seqnr='Seqnr%207',PoaType='PoaType%207',ValidFrom=datetime'2016-07-01T16%3A46%3A48',Orgeh='Orgeh%207')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 8",
+	"CompCode": "CompCode 8",
+	"Sprps": "Sprps 8",
+	"Status": "Status 8",
+	"StatusTxt": "StatusTxt 8",
+	"CompCodeTxt": "CompCodeTxt 8",
+	"Operation": "Operation 8",
+	"OperationTxt": "OperationTxt 8",
+	"ValidTo": "/Date(1562863608000)/",
+	"Pernr": "Pernr 8",
+	"Seqnr": "Seqnr 8",
+	"PoaTypeText": "PoaTypeText 8",
+	"PoaType": "PoaType 8",
+	"ValidFrom": "/Date(1133455598000)/",
+	"OrgunitShort": "OrgunitShort 8",
+	"Orgeh": "Orgeh 8",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%208',Sprps='Sprps%208',ValidTo=datetime'2019-07-11T16%3A46%3A48',Pernr='Pernr%208',Seqnr='Seqnr%208',PoaType='PoaType%208',ValidFrom=datetime'2016-05-14T16%3A46%3A48',Orgeh='Orgeh%208')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 9",
+	"CompCode": "CompCode 9",
+	"Sprps": "Sprps 9",
+	"Status": "Status 9",
+	"StatusTxt": "StatusTxt 9",
+	"CompCodeTxt": "CompCodeTxt 9",
+	"Operation": "Operation 9",
+	"OperationTxt": "OperationTxt 9",
+	"ValidTo": "/Date(968687208000)/",
+	"Pernr": "Pernr 9",
+	"Seqnr": "Seqnr 9",
+	"PoaTypeText": "PoaTypeText 9",
+	"PoaType": "PoaType 9",
+	"ValidFrom": "/Date(1011717998000)/",
+	"OrgunitShort": "OrgunitShort 9",
+	"Orgeh": "Orgeh 9",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%209',Sprps='Sprps%209',ValidTo=datetime'2000-09-11T15%3A46%3A48',Pernr='Pernr%209',Seqnr='Seqnr%209',PoaType='PoaType%209',ValidFrom=datetime'2014-01-25T15%3A46%3A48',Orgeh='Orgeh%209')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}, {
+	"Subty": "Subty 10",
+	"CompCode": "CompCode 10",
+	"Sprps": "Sprps 10",
+	"Status": "Status 10",
+	"StatusTxt": "StatusTxt 10",
+	"CompCodeTxt": "CompCodeTxt 10",
+	"Operation": "Operation 10",
+	"OperationTxt": "OperationTxt 10",
+	"ValidTo": "/Date(1508518008000)/",
+	"Pernr": "Pernr 10",
+	"Seqnr": "Seqnr 10",
+	"PoaTypeText": "PoaTypeText 10",
+	"PoaType": "PoaType 10",
+	"ValidFrom": "/Date(1136133998000)/",
+	"OrgunitShort": "OrgunitShort 10",
+	"Orgeh": "Orgeh 10",
+	"__metadata": {
+		"uri": "PowerOfAttorneyOverviewSet(Subty='Subty%2010',Sprps='Sprps%2010',ValidTo=datetime'2017-10-20T16%3A46%3A48',Pernr='Pernr%2010',Seqnr='Seqnr%2010',PoaType='PoaType%2010',ValidFrom=datetime'2009-10-06T15%3A46%3A48',Orgeh='Orgeh%2010')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.PowerOfAttorneyOverview"
+	}
+}]

@@ -1,0 +1,8 @@
+/* Enter your custom styles here */
+.powerOfAttorney .sapUiRespGrid {
+    line-height: 2.2;
+}
+
+.powerOfAttorney .noPadding .sapMPanelContent {
+    padding: 0;
+}

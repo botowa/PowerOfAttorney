@@ -1,0 +1,71 @@
+[{
+	"CompanyCode": "CompanyCode 1",
+	"CompanyCodeText": "CompanyCodeText 1",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%201')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 2",
+	"CompanyCodeText": "CompanyCodeText 2",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%202')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 3",
+	"CompanyCodeText": "CompanyCodeText 3",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%203')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 4",
+	"CompanyCodeText": "CompanyCodeText 4",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%204')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 5",
+	"CompanyCodeText": "CompanyCodeText 5",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%205')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 6",
+	"CompanyCodeText": "CompanyCodeText 6",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%206')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 7",
+	"CompanyCodeText": "CompanyCodeText 7",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%207')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 8",
+	"CompanyCodeText": "CompanyCodeText 8",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%208')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 9",
+	"CompanyCodeText": "CompanyCodeText 9",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%209')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}, {
+	"CompanyCode": "CompanyCode 10",
+	"CompanyCodeText": "CompanyCodeText 10",
+	"__metadata": {
+		"uri": "AccountingAreaSet('CompanyCode%2010')",
+		"type": "ZHCM_XSS_VTV_REQ_SRV_01.AccountingArea"
+	}
+}]
